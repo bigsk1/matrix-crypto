@@ -1,5 +1,7 @@
 # Matrix Crypto
 
+[![PyPI version](https://img.shields.io/pypi/v/matrixcrypto?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/matrixcrypto/)
+
 Matrix Crypto fills a terminal with falling cryptocurrency tickers and USD prices. Prices come from CoinGecko's public API. An offline mode displays tickers without making network requests. No API key or `.env` file is required to run the app.
 
 ![Matrix Crypto terminal display](https://raw.githubusercontent.com/bigsk1/matrix-crypto/main/img/matrix.png)
@@ -11,9 +13,26 @@ Matrix Crypto fills a terminal with falling cryptocurrency tickers and USD price
 - A terminal with color support
 - Network access for live prices; offline mode works without it
 
+## Run with uv
+
+On Omarchy or any system with `uv`, run Matrix Crypto in an isolated environment:
+
+```bash
+uvx matrixcrypto --offline
+```
+
+Omit `--offline` for live prices. Press any key, including Ctrl+C, to exit. To run the latest release explicitly, use `uvx matrixcrypto@latest --offline`.
+
 ## Install
 
-Install from [PyPI](https://pypi.org/project/matrixcrypto/) in a virtual environment:
+To install the `matrixcrypto` command with `uv`, run:
+
+```bash
+uv tool install matrixcrypto
+matrixcrypto
+```
+
+You can also install from [PyPI](https://pypi.org/project/matrixcrypto/) in a virtual environment:
 
 ```bash
 python3.12 -m venv .venv
@@ -24,13 +43,23 @@ matrixcrypto
 
 On Windows, use `py -3.14 -m venv .venv`, activate with `.venv\Scripts\activate`, then run `python -m pip install matrixcrypto` and `matrixcrypto`.
 
-On Omarchy or any system with `uv`, you can run the app in an isolated environment with `uvx`:
+## Upgrade
+
+If you installed Matrix Crypto with `uv tool install`, run:
 
 ```bash
-uvx matrixcrypto --offline
+uv tool upgrade matrixcrypto
 ```
 
-Omit `--offline` for live prices. Press any key, including Ctrl+C, to exit.
+To install or replace the tool with the latest release in one step, use `uv tool install matrixcrypto@latest`.
+
+If you installed it with `pip`, activate the same virtual environment and run:
+
+```bash
+python -m pip install --upgrade matrixcrypto
+```
+
+If you use `matrixc`, rerun the GitHub installer to update that installation.
 
 ## Commands
 
