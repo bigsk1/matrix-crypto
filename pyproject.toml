@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=84.1.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "matrixcrypto"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Matrix-style terminal display for cryptocurrency tickers and prices"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -21,10 +21,12 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Terminals",
 ]
 dependencies = [
-    "requests>=2.31,<3",
+    "certifi>=2026.10.19",
+    "requests>=2.33,<3",
     "windows-curses>=2.4.2,<3; platform_system == 'Windows'",
 ]
 

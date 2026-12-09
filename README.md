@@ -6,11 +6,10 @@ Matrix Crypto fills a terminal with falling cryptocurrency tickers and USD price
 
 ## Requirements
 
-- Python 3.12 or newer
+- Python 3.12 or newer on Linux and macOS
+- Python 3.12 through 3.14 on Windows, where `windows-curses` supplies the terminal support
 - A terminal with color support
 - Network access for live prices; offline mode works without it
-
-On Windows, the `windows-curses` dependency is installed automatically.
 
 ## Install
 
@@ -23,18 +22,15 @@ python -m pip install matrixcrypto
 matrixcrypto
 ```
 
-On Windows, use `py -3.12 -m venv .venv`, activate with `.venv\Scripts\activate`, then run `python -m pip install matrixcrypto` and `matrixcrypto`.
+On Windows, use `py -3.14 -m venv .venv`, activate with `.venv\Scripts\activate`, then run `python -m pip install matrixcrypto` and `matrixcrypto`.
 
-With uv:
+On Omarchy or any system with `uv`, you can run the app in an isolated environment with `uvx`:
 
 ```bash
-uv venv --python 3.12
-uv pip install matrixcrypto
-source .venv/bin/activate
-matrixcrypto
+uvx matrixcrypto --offline
 ```
 
-Press any key, including Ctrl+C, to exit.
+Omit `--offline` for live prices. Press any key, including Ctrl+C, to exit.
 
 ## Commands
 
